@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voedselverspilling in het Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Restjes Reflectie 🍽️</h1>
+
+    <div class="slider-section">
+      <label for="slider">Wat blijft er nog van je maaltijd over?</label>
+      <input type="range" id="slider" min="0" max="100" step="1" value="50" />
+      <div id="emoji">😐</div>
+    </div>
+
+    <div class="choice-section">
+      <h2>Wat wil je doen met je restjes?</h2>
+      <div class="buttons">
+        <button id="meenemen">🥡 Meenemen</button>
+        <button id="achterlaten">🍴 Achterlaten</button>
+        <button id="twijfel">🤔 Twijfel</button>
+      </div>
+    </div>
+
+    <div id="feedback"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

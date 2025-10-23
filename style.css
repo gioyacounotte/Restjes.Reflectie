@@ -1,0 +1,79 @@
+/* Algemene stijl */
+body {
+    font-family: 'Futura', 'Trebuchet MS', sans-serif;
+    background: linear-gradient(to bottom right, #dadbcd, #bebf9f);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #214551;
+  }
+  
+  /* Hoofdcontainer */
+  .container {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 30px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+  }
+  
+  /* Titels */
+  h1, h2 {
+    color: #214551;
+    margin-bottom: 15px;
+  }
+  
+  /* Slider */
+  .slider-section {
+    margin: 20px 0;
+  }
+  
+  #slider {
+    width: 100%;
+    accent-color: #214551;
+  }
+  
+  #emoji {
+    font-size: 3rem;
+    margin-top: 10px;
+  }
+  
+  /* Knoppen */
+  .buttons {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  button {
+    background-color: #214551;
+    color: #dadbcd;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-family: 'Futura', 'Trebuchet MS', sans-serif;
+    transition: background 0.3s, transform 0.1s;
+  }
+  
+  button:hover {
+    background-color: #bebf9f;
+    color: #214551;
+    transform: scale(1.05);
+  }
+  
+  /* Feedback */
+  #feedback {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #214551;
+  }
+  
